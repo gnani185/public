@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Privacy Policy - Hosanna TV</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fff;
+        --ink: #201e22;
+        --muted: #686269;
+        --line: #eae6e3;
+        --surface: #f8f5f0;
+        --accent: #bb2026;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #17171b;
+          --ink: #fbf8f5;
+          --muted: #bbb7c1;
+          --line: #37363e;
+          --surface: #262529;
+          --accent: #ff8983;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          sans-serif;
+      }
+      .theme-anchor {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        overflow: hidden;
+      }
+      #theme-light:target ~ main {
+        color-scheme: light;
+        --bg: #fff;
+        --ink: #201e22;
+        --muted: #686269;
+        --line: #eae6e3;
+        --surface: #f8f5f0;
+        --accent: #bb2026;
+      }
+      #theme-dark:target ~ main {
+        color-scheme: dark;
+        --bg: #17171b;
+        --ink: #fbf8f5;
+        --muted: #bbb7c1;
+        --line: #37363e;
+        --surface: #262529;
+        --accent: #ff8983;
+      }
+      main {
+        min-height: 100vh;
+        width: 100%;
+        background: var(--bg);
+        color: var(--ink);
+        padding: 32px 20px 48px;
+      }
+      .document {
+        max-width: 720px;
+        margin: 0 auto;
+        overflow-wrap: anywhere;
+      }
+      .brand {
+        font-size: 0.8rem;
+        letter-spacing: 0.1em;
+        font-weight: 750;
+        color: var(--accent);
+        margin: 0 0 12px;
+      }
+      h1,
+      h2,
+      h3 {
+        color: var(--accent);
+        font-weight: 700;
+        line-height: 1.3;
+        margin: 1.5em 0 0.55em;
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 1.85rem;
+        letter-spacing: -0.03em;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+      h3 {
+        font-size: 1.08rem;
+      }
+      p {
+        margin: 0.7em 0 1em;
+      }
+      ul {
+        padding-inline-start: 1.5em;
+      }
+      li {
+        margin: 0.35em 0;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      small {
+        color: var(--muted);
+      }
+      .review {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 16px;
+        color: var(--muted);
+        margin: 16px 0 24px;
+        font-size: 0.9rem;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 32px;
+        padding-top: 16px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      @media (min-width: 700px) {
+        main {
+          padding: 56px 36px 64px;
+        }
+        h1 {
+          font-size: 2.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <span class="theme-anchor" id="theme-light" aria-hidden="true"></span
+    ><span class="theme-anchor" id="theme-dark" aria-hidden="true"></span>
+    <main>
+      <article class="document">
+        <p class="brand">HOSANNA TV</p>
+        <h1>Privacy Policy</h1>
+        <p class="review"><strong>Effective date:</strong> 26 December 2026</p>
+        <p>
+          Hosanna TV (“we”, “our” or “us”) operates the Hosanna TV mobile application. This policy
+          describes how the redesigned v3 application handles information. Watching live broadcasts
+          and reading public content do not require an account.
+        </p>
+
+        <h2>1. Information you provide</h2>
+        <p>
+          If you choose to sign in, Firebase Authentication handles your account. Account
+          information may include your email address, a unique account identifier, your sign-in
+          provider, email verification status, and the authentication information needed to
+          establish and maintain your session. If you use email and password, your credentials are
+          submitted to Firebase Authentication; we do not store your password in our preference
+          database. Where Google or Apple sign-in is available, the provider handles authentication
+          and supplies the information you authorize.
+        </p>
+        <p>
+          If you contact us or send feedback, your email app opens a message for you to review and
+          send. We receive only the information you choose to send to us and use it to respond to
+          your request.
+        </p>
+
+        <h2>2. Preferences and viewing</h2>
+        <p>
+          Guests can use public content and adjust viewing preferences without creating an account.
+          If you sign in and choose to sync, we save your appearance preference, autoplay setting,
+          verse language, the most recently played channel, and an update timestamp against your
+          account in Firebase Cloud Firestore. This allows your preferences to be restored across
+          devices. We do not maintain a detailed viewing-history or prayer-request database through
+          this app.
+        </p>
+        <p>
+          When you use the app, Firebase and our content or streaming providers may process
+          technical information, such as IP addresses, request information, device or service
+          identifiers, and operational logs, to deliver content, maintain security, and keep the
+          service reliable. The v3 application does not include advertising or a separately
+          configured Firebase Analytics or Crashlytics reporting integration.
+        </p>
+
+        <h2>3. Notifications</h2>
+        <p>
+          Ministry announcement notifications are optional. If you enable them, Firebase Cloud
+          Messaging registers your app installation and subscribes it to a public announcement
+          topic. Firebase may process an installation identifier, registration and topic
+          subscription information to deliver notifications. The app stores your notification choice
+          on your device; it does not attach the subscription to your signed-in account.
+        </p>
+        <p>
+          You can turn notifications off in the app or block them in your device settings.
+          Unsubscribing may require an internet connection, and messages already accepted for
+          delivery cannot be recalled. Your notification choice does not affect access to
+          broadcasts.
+        </p>
+
+        <h2>4. Use and sharing of information</h2>
+        <p>
+          We use information to provide the app, sign you in, verify accounts, restore preferences,
+          deliver requested notifications, respond to enquiries, and protect and operate the
+          service. We do not sell personal information or use app information to target advertising.
+        </p>
+        <p>
+          Google Firebase provides authentication, storage and messaging services. Sign-in
+          providers, streaming hosts, hosting services and external services may process information
+          needed to provide the features you choose to use. You can learn more about Google's
+          Firebase practices in
+          <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a
+          >. Information may be disclosed where required by applicable law or to protect the
+          security and rights of the service or its users.
+        </p>
+        <p>
+          Service providers may process information in countries other than the country in which you
+          use the app, subject to their applicable safeguards and legal obligations.
+        </p>
+
+        <h2>5. Retention, security and your choices</h2>
+        <p>
+          Your account and synced settings remain in Firebase while the account exists. Signing out
+          stops syncing on the device but does not delete your cloud account or settings.
+          Authentication services, security logs, and provider backups may have separate retention
+          periods. Information that must be retained for security or legal obligations is handled
+          separately where applicable.
+        </p>
+        <p>
+          We use authenticated access controls for your account preferences. No internet-connected
+          system is completely secure.
+        </p>
+        <p>
+          You can use the app as a guest, sign out, change your synced preferences, or turn
+          notifications off. To delete your account in the app, open Account, select Delete account,
+          and confirm your identity. This removes your Firebase account and synced settings. You can
+          continue using the app as a guest. Public announcement notifications are a separate device
+          preference; you can disable them under Settings &gt; Notifications.
+        </p>
+        <p>
+          If you no longer have access to the app, visit our
+          <a href="account-deletion.html">account deletion request page</a> or contact the ministry
+          using the address below. We may need to verify that you own the account before processing
+          requests for deletion, access or correction.
+        </p>
+
+        <h2>6. External services</h2>
+        <p>
+          Video, telephone, email, sharing and any approved external offerings links may open
+          services outside Hosanna TV at your request. Those services have their own privacy
+          practices. The app does not process payments or collect payment card or banking
+          information for offerings.
+        </p>
+
+        <h2>7. Children's privacy</h2>
+        <p>
+          Hosanna TV is a general-audience service. Accounts are optional. If applicable law
+          requires parental or guardian consent, a parent or guardian should review the service
+          before a child creates an account. If you believe a child has provided personal
+          information without the required consent, contact us.
+        </p>
+
+        <h2>8. Changes to this policy</h2>
+        <p>
+          We may update this policy when the app or our information-handling practices change. The
+          current policy will be available in the app.
+        </p>
+        <h2>9. Contact us</h2>
+        <p>
+          Hosanna TV<br />87-4, Arcot Road, Vadapalani<br />Chennai, Tamil Nadu 600026<br />India
+        </p>
+        <p>Email: <a href="mailto:hosannatvhd@gmail.com">hosannatvhd@gmail.com</a></p>
+        <footer>Hosanna TV · Privacy Policy</footer>
+      </article>
+    </main>
+  </body>
+</html>
